@@ -1,6 +1,3 @@
-# Content
-***
-
 ### Weapons
 - TODO: M1000 Classic
 - TODO: Sludge Pump
