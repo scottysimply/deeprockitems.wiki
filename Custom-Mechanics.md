@@ -1,9 +1,11 @@
 # Custom Mechanics
 ***
 
-This mod implements the following mechanics:
+### Item Mechanics
 - TODO: Charged Shots (Easy)
-- TODO: Upgrade Menu (Hard)
 - TODO: Weapon Upgrades (Medium)
-- TODO: Quests (Medium)
 - TODO: Interactive Projectile (Very Hard)
+
+### World Mechanics
+- TODO: Quests (Medium)
+- TODO: Upgrade Menu (Hard)
