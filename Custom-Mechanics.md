@@ -1,6 +1,3 @@
-# Custom Mechanics
-***
-
 ### Item Mechanics
 - TODO: Charged Shots (Easy)
 - TODO: Weapon Upgrades (Medium)
