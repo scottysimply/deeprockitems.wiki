@@ -69,33 +69,72 @@ This mod introduces 9 upgrades and 12 overclocks. Each upgrade has a list of wea
   - Equippable on the M1000 Classic.
 
 ***
+
 ## How does it work?
 Click the dropdown below to read about the logic involved in an upgrade system.
 <details>
 <summary>Nerd Talk</summary>
+
 ## Upgrade Systems
 At its base, an upgrade system on an item requires 3 aspects. It needs to store and load data onto the item, it needs to be able to do something when that data is stored, and it needs to enable and disable the upgrade according to the user. This section will cover each section individually, however putting them together is very easy. I recommend starting with a weapon that you've already made, since this can apply to any weapon.
 
-## Toggling Stat Changes
+### Toggling Stat Changes
 Let's say you created a very cool magic weapon, but you've decided that you prefer playing ranger (everyone does). You don't want to put any more effort into making a new weapon, but you don't want to give up on the magic weapon you made. Just make it toggle between magic and ranged damage!
 
-There is a method on `ModItem` called `RightClick()` that is called when the player right clicks. This is a perfect place to toggle between item stats! Create a Boolean field called something along the lines of `rangedMode`, and set it to false by default. Override `RightClick()` like the following:
+There is a method on `ModItem` called `RightClick()` that is called when the player right clicks and `CanRightClick()` returns true. This is a perfect place to toggle between item stats! Create a Boolean field called something along the lines of `rangedMode`, and set it to false by default. Override `RightClick()` like the following:
 ```cs
 private bool rangedMode = false;
+public override bool CanRightClick() => true;
 public override void RightClick()
 {
 
-}```
+}
+```
 The flow of logic is going to be the following:
 1. When the user right clicks on the weapon, toggle `rangedMode`.
 2. If `rangedMode` is true:
-  - Set the item's damage type to ranged
-  - Make the item no longer consume mana
-  - Make the item consume ammo.
-    - For weapons that consume ammo, you need to set `Item.shoot` to anything above 0 (purification powder is the typical example). If the weapon shoots a predefined projectile, you have override `ModifyShootStats()` and change the `type` in there. This is an exercise for the reader.
+   - Set the item's damage type to ranged
+   - Make the item no longer consume mana
+   - Not required: Make the item consume ammo.
+     - For weapons that consume ammo, you need to set `Item.shoot` to anything above 0 (purification powder is the typical example). If the weapon should shoot the same projectile no matter the ammo, you have override `ModifyShootStats()` and change the `type` in there. This is an exercise for the reader.
 3. If `rangedMode` is set to false:
-  - Set the item's damage type to magic
-  - Make the item consume mana
-  - Make the item no longer consume ammo.
-4. I recommend moving the preceding code into its own method. This means we're not so limited on when we call the code.
+   - Set the item's damage type to magic
+   - Make the item consume mana
+   - Not required: Make the item no longer consume ammo.
+
+As an example, the code should look similar to this:
+```cs
+private bool rangedMode = false;
+public override bool CanRightClick() => true;
+public override void RightClick()
+{
+    ToggleRanged();
+}
+public void ToggleRanged()
+{
+    rangedMode = !rangedMode;
+    if (rangedMode)
+    {
+        Item.mana = 0;
+        Item.DamageType = DamageClass.Ranged;
+        Item.useAmmo = AmmoID.Arrow;
+        Item.shoot = ProjectileID.PurificationPowder;
+    }
+    else
+    {
+        Item.mana = 10;
+        Item.DamageType = DamageClass.Magic;
+        Item.useAmmo = AmmoID.None;
+        Item.shoot = ProjectileID.GreenLaser;
+    }
+}
+```
+This makes the weapon shoot a Green Laser when in magic mode, and a fed-in arrow in ranged mode: This covers two of the 3 requirements for an upgrade system. This is really cool!.. but it's lacking something. Try exiting the world (or game), and rejoin. The item loses all effects it had. This is fine for _now_, but do you really want to right click on your item every time you boot up your game? It's time to learn saving and loading data.
+
+### Saving and Loading Data
+Not the most original name for a section, but alright. Saving and loading data is done via two methods: `SaveData()` and `LoadData()`. `LoadData()` is called when the item is loaded, typically when the player is loaded by opening the character select menu. `SaveData()` is called when the item is saved, typically on world close.
+
+Additional data is stored as a `TagCompound`, which is a key-value pair system very similar to JSON or dictionaries. The key in question is a string, with any given label you want. The value is an `object`, however it's best to store something as the most efficient form. For example, if you only need a number that will always be below 255, store it as a byte. For our example, we only need to store a single Boolean, so we will store a bool.
+
+**IMPORTANT**: If data is attempted to be retrieved and does not exist, the game will crash whenever it tries to load the data. _ALWAYS_ check for a tag to exist with `tag.ContainsKey()`. If the tag doesn't exist, create it. Not only will you be unhappy as a developer, since you're trying to load data that doesn't exist, but your users will be _very_ unhappy with your mod. Always use protection when modding.
 </details>
