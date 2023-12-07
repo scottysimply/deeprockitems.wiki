@@ -70,5 +70,32 @@ This mod introduces 9 upgrades and 12 overclocks. Each upgrade has a list of wea
 
 ***
 ## How does it work?
-Click the dropdown below to read about the logic of having an upgrade system on items.
-TODO.
+Click the dropdown below to read about the logic involved in an upgrade system.
+<details>
+<summary>Nerd Talk</summary>
+## Upgrade Systems
+At its base, an upgrade system on an item requires 3 aspects. It needs to store and load data onto the item, it needs to be able to do something when that data is stored, and it needs to enable and disable the upgrade according to the user. This section will cover each section individually, however putting them together is very easy. I recommend starting with a weapon that you've already made, since this can apply to any weapon.
+
+## Toggling Stat Changes
+Let's say you created a very cool magic weapon, but you've decided that you prefer playing ranger (everyone does). You don't want to put any more effort into making a new weapon, but you don't want to give up on the magic weapon you made. Just make it toggle between magic and ranged damage!
+
+There is a method on `ModItem` called `RightClick()` that is called when the player right clicks. This is a perfect place to toggle between item stats! Create a Boolean field called something along the lines of `rangedMode`, and set it to false by default. Override `RightClick()` like the following:
+```cs
+private bool rangedMode = false;
+public override void RightClick()
+{
+
+}```
+The flow of logic is going to be the following:
+1. When the user right clicks on the weapon, toggle `rangedMode`.
+2. If `rangedMode` is true:
+  - Set the item's damage type to ranged
+  - Make the item no longer consume mana
+  - Make the item consume ammo.
+    - For weapons that consume ammo, you need to set `Item.shoot` to anything above 0 (purification powder is the typical example). If the weapon shoots a predefined projectile, you have override `ModifyShootStats()` and change the `type` in there. This is an exercise for the reader.
+3. If `rangedMode` is set to false:
+  - Set the item's damage type to magic
+  - Make the item consume mana
+  - Make the item no longer consume ammo.
+4. I recommend moving the preceding code into its own method. This means we're not so limited on when we call the code.
+</details>
