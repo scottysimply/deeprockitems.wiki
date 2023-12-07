@@ -9,7 +9,7 @@ The following weapons in this mod implement charged shots:
 - TODO: Plasma Pistol
     - The Plasma Pistol can fire shots semi-automatically. If the use bind is held, the weapon will charge up and fires once charged. Charged shots move slower and deal more damage. Hitting this charged shot with an uncharged shot will make it explode, dealing heavy damage to targets in a large range.
 ***
-## Code
+## How does it work?
 Click the dropdown below to read about the logic of charged shots, and learn how to implement your own!
 <details>
 <summary>Nerd Talk</summary>
