@@ -81,7 +81,7 @@ At its base, an upgrade system on an item requires 3 aspects. It needs to store 
 ### Toggling Stat Changes
 Let's say you created a very cool magic weapon, but you've decided that you prefer playing ranger (everyone does). You don't want to put any more effort into making a new weapon, but you don't want to give up on the magic weapon you made. Just make it toggle between magic and ranged damage!
 
-There is a method on `ModItem` called `RightClick()` that is called when the player right clicks and `CanRightClick()` returns true. This is a perfect place to toggle between item stats! Create a Boolean field called something along the lines of `rangedMode`, and set it to false by default. Override `RightClick()` like the following:
+There is a method on `ModItem` called `RightClick()` that is ran whenever the player right clicks on the weapon inside the inventory; the method `CanRightClick()` must return true in order to allow that to happen. `RightClick()` is a perfect place to toggle between item stats! Create a Boolean field called something along the lines of `rangedMode`, and set it to false by default. Override `RightClick()` like the following:
 ```cs
 private bool rangedMode = false;
 public override bool CanRightClick() => true;
@@ -108,11 +108,11 @@ private bool rangedMode = false;
 public override bool CanRightClick() => true;
 public override void RightClick()
 {
+    rangedMode = !rangedMode;
     ToggleRanged();
 }
 public void ToggleRanged()
 {
-    rangedMode = !rangedMode;
     if (rangedMode)
     {
         Item.mana = 0;
@@ -136,5 +136,27 @@ Not the most original name for a section, but alright. Saving and loading data i
 
 Additional data is stored as a `TagCompound`, which is a key-value pair system very similar to JSON or dictionaries. The key in question is a string, with any given label you want. The value is an `object`, however it's best to store something as the most efficient form. For example, if you only need a number that will always be below 255, store it as a byte. For our example, we only need to store a single Boolean, so we will store a bool.
 
-**IMPORTANT**: If data is attempted to be retrieved and does not exist, the game will crash whenever it tries to load the data. _ALWAYS_ check for a tag to exist with `tag.ContainsKey()`. If the tag doesn't exist, create it. Not only will you be unhappy as a developer, since you're trying to load data that doesn't exist, but your users will be _very_ unhappy with your mod. Always use protection when modding.
+To store data through `SaveData()`, all you have to do is assign the `tag` argument at the key to the data you wish to store. To load data with `LoadData()`, you just do the inverse. You do have to add an explicit cast though, as `TagCompound` is essentially a Dictionary of `<string, object>`.
+
+**IMPORTANT**: If a key does not exist, the player will not load and will be unable to be played until the key is found. Always _ALWAYS_ surround `LoadData()` in `if (tag.ContainsKey(key)) { }`, otherwise you will have a very hard time developing for your mod.
+
+Let's load some data!
+```cs
+private bool rangedMode = false;
+public override void SaveData(TagCompound tag)
+{
+    tag["rangedMode"] = rangedMode;
+}
+public override void LoadData(TagCompound tag)
+{
+    // Note the ContainsKey() check
+    if (tag.ContainsKey("rangedMode"))
+    {
+        rangedMode = (bool)tag["rangedMode"]; // Note the cast to a bool. Always do this.
+    }
+    ToggleRanged(); // Using the method from earlier to update whether the weapon is magic or ranged.
+}
+```
+
+By combining the previous two techniques, this will ensure that your weapon can change something through user input. A full-blown upgrade system is much harder to implement (requiring UI knowledge, item validation, and more). This guide is supposed to be relatively simple and help lesser experienced modders dip their toes into harder mechanics, one-by-one. If you want to take on the challenge, check TODO: Upgrade System to view more.
 </details>
