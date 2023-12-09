@@ -42,7 +42,7 @@ public override void AI()
             Projectile.Kill();
             return;
         }
-        Main.player[Main.myPlayer].useTime = Main.player[Main.myPlayer].useAnimation = 2;
+        Main.player[Main.myPlayer].itemTime = Main.player[Main.myPlayer].itemAnimation = 2;
         Projectile.Center = Main.LocalPlayer.Center;
         if (Projectile.ai[2]++ >= CHARGE_TIME)
         {
