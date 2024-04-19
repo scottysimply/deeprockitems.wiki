@@ -1,4 +1,4 @@
-| Sludge Pump |
+| <img src="https://github.com/scottysimply/deeprockitems/blob/4ffdf61b7ef554407f63a7d22c2319773d9a3dc2/Content/Items/Weapons/SludgePump.png" alt="Icon for the Sludge Pump." style="height:1em"/>Sludge Pump |
 | ---------- |
 | Damage: 34 |
 | Crit chance: 4% | 
