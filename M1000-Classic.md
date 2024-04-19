@@ -1,4 +1,4 @@
-| <img src="https://github.com/scottysimply/deeprockitems/blob/4ffdf61b7ef554407f63a7d22c2319773d9a3dc2/Content/Items/Weapons/M1000Classic.png" alt="Icon for the M1000Classic." style="height:1em"/> M1000 Classic |
+| <img src="https://github.com/scottysimply/deeprockitems/blob/4ffdf61b7ef554407f63a7d22c2319773d9a3dc2/Content/Items/Weapons/M1000.png" alt="Icon for the M1000Classic." style="height:1em"/> M1000 Classic |
 | ---------- |
 | Damage: 45 |
 | Crit chance: 17% | 
