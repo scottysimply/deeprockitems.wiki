@@ -1,4 +1,3 @@
-# Sludge Pump
 | Sludge Pump |
 | ---------- |
 | Damage: 34 |
