@@ -1,4 +1,3 @@
-# Experimental Plasma Charger
 | <img src="https://github.com/scottysimply/deeprockitems/blob/4ffdf61b7ef554407f63a7d22c2319773d9a3dc2/Content/Items/Weapons/PlasmaPistol.png" alt="Icon for the Experimental Plasma Charger." style="height:1em"/> Experimental Plasma Charger |
 | ---------- |
 | Damage: 15 |
