@@ -1,4 +1,4 @@
-| Jury-Rigged Boomstick |
+| <img src="https://github.com/scottysimply/deeprockitems/blob/4ffdf61b7ef554407f63a7d22c2319773d9a3dc2/Content/Items/Weapons/JuryShotgun.png" alt="Icon for the Jury-Rigged Boomstick." style="height:1em"/> Jury-Rigged Boomstick |
 | ---------- |
 | Damage: 16 |
 | Crit chance: 4% | 
