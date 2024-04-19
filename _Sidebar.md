@@ -1,6 +1,6 @@
 - Items
   - Weapons
     - [[Experimental Plasma Charger]]
-    - [Jury-Rigged Boomstick](Jury Rigged Boomstick)
+    - [[Jury‐Rigged Boomstick]]
     - [[Sludge Pump]]
     - [[M1000 Classic]]
