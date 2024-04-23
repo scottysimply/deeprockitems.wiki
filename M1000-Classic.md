@@ -12,7 +12,7 @@ The **M1000 Classic** is a Hardmode gun that can be charged. When _Use Item_ (de
 The M100 Classic has 4 recipe variants, and is not used in any recipes.
 | Result               | Ingredients                                                        | Station       |
 |:--------------------:| ------------------------------------------------------------------ |:-------------:|
-| 1x **M1000 Classic** | Musket or The Undertaker<br>Illegal Gun Parts<br>20x Cobalt or Palladium Bar<br>15x Soul of Night | Mythril Anvil |
+| **M1000 Classic** | 1x Musket or The Undertaker<br>1x Illegal Gun Parts<br>20x Cobalt or Palladium Bar<br>15x Soul of Night | Mythril Anvil |
 
 ## Upgrades
 The M1000 Classic has 8 upgrades associated with it.
