@@ -13,7 +13,7 @@ The **Experimental Plasma Charger (EPC)** is a Pre-Hardmode magic weapon that sh
 The EPC is not used in any recipes.
 | Result               | Ingredients                                                        | Station       |
 |:--------------------:| ------------------------------------------------------------------ |:-------------:|
-| 1x **Experimental Plasma Charger** | 10x Gold or Platinum Bar<br>8x Amethyst<br>5x Fallen Star | Anvil |
+| **Experimental Plasma Charger** | 10x Gold or Platinum Bar<br>8x Amethyst<br>5x Fallen Star | Anvil |
 
 ## Upgrades
 The EPC has 8 upgrades associated with it.
