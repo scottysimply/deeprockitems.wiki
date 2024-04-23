@@ -29,5 +29,5 @@ The M1000 Classic has 8 upgrades associated with it.
 
 ## Notes
  - The M1000 was the weapon that sparked the creation of this mod.
- - As Hipster removes charged shots, it should not be paired with Blowthrough Rounds.
+ - As Hipster removes charged shots, it should not be paired with Quick Charge.
  - Enabling autoswing does not make shots fire after charging.
