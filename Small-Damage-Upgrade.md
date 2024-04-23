@@ -8,7 +8,7 @@ The **Small Damage Upgrade** is a Pre-Hardmode upgrade equippable on all weapons
 The Small Damage Upgrade is not used in any recipes.
 | Result               | Ingredients                                                        | Station       |
 |:--------------------:| ------------------------------------------------------------------ |:-------------:|
-| 1x **Upgrade: Small Damage Upgrade** | Upgrade Token<br>15x Gold or Platinum Bar<br>5x Rage or Wrath Potion | Anvil |
+| **Upgrade: Small Damage Upgrade** | 1x Upgrade Token<br>15x Gold or Platinum Bar<br>5x Rage or Wrath Potion | Anvil |
 
 ## Valid Weapons
 The Small Damage Upgrade can be equipped on all weapons.
