@@ -13,7 +13,7 @@ The **Sludge Pump** is a Pre-Hardmode magic weapon that shoots toxic sludge ball
 The Sludge Pump is not used in any recipes.
 | Result               | Ingredients                                                        | Station       |
 |:--------------------:| ------------------------------------------------------------------ |:-------------:|
-| 1x **Sludge Pump** | 15x Hellstone Bar<br>50x Gel<br>15x Bone<br>15x | Solidifier |
+| **Sludge Pump** | 15x Hellstone Bar<br>50x Gel<br>15x Bone<br>15x | Solidifier |
 
 ## Upgrades
 The Sludge Pump has 8 upgrades associated with it.
