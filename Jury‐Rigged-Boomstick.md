@@ -11,7 +11,7 @@ The **Jury-Rigged Boomstick** is a Pre-Hardmode shotgun that shoots 5-7 pellets.
 The Jury-Rigged Boomstick has 4 recipe variants, and is not used in any recipes.
 | Result               | Ingredients                                                        | Station       |
 |:--------------------:| ------------------------------------------------------------------ |:-------------:|
-| 1x **Jury-Rigged Boomstick** | Boomstick<br>Illegal Gun Parts<br>8x Demonite or Crimtane Bar<br>10x Vile or Vicious Powder | Anvil |
+| **Jury-Rigged Boomstick** | 1x Boomstick<br>1x Illegal Gun Parts<br>8x Demonite or Crimtane Bar<br>10x Vile or Vicious Powder | Anvil |
 
 ## Upgrades
 The Jury-Rigged Boomstick has 8 upgrades associated with it.
