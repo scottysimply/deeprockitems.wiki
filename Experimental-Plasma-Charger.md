@@ -3,11 +3,11 @@
 | Damage: 15 |
 | Crit chance: 4% | 
 | Mana cost: 7 |
-| Use time: 7 (insanely fast) |
-| Charge time: 1.25s |
+| Use time: 14 (insanely fast) |
+| Charge time: 0.75s |
 | Sell price: 0g |
 
-The **Experimental Plasma Charger (EPC)** is a Pre-Hardmode magic weapon that shoots small plasma balls. After fully charging, the EPC immediately fires a large, unstable plasma ball. When coming into contact with any friendly projectile, including other plasma balls, it will explode and deal high damage in range. The EPC can be upgraded to modify how the weapon behaves.
+The **Experimental Plasma Charger (EPC)** is a Pre-Hardmode magic weapon that shoots small plasma balls. When the weapon reaches full charge, the weapon will instead fire a large, slow moving plasma orb that deals 3x the base damage of the weapon.
 
 ## Recipe
 The EPC is not used in any recipes.
@@ -16,19 +16,24 @@ The EPC is not used in any recipes.
 | **Experimental Plasma Charger** | 10x Gold or Platinum Bar<br>8x Amethyst<br>5x Fallen Star | Anvil |
 
 ## Upgrades
-The EPC has 8 upgrades associated with it.
+The EPC has 6 upgrades associated with it.
 | Upgrade | Description
 |:------------- |:----------------- |
 | Small Damage Upgrade | Increases the weapon's damage by 5. |
-| Hot Plasma | All plasma will set enemies on fire. |
 | Armor Piercing | Makes the weapon ignore 10 defense. |
 | Quick Charge | Makes the weapon charge 25% faster. |
 | Overtuned Nozzle | Increases the velocity of the large plasma ball. |
-| E-Z Boom | Large plasma automatically explodes on contact. |
-| Piercing Plasma | Large plasma will pierce enemies and terrain, but can no longer explode. |
-| Mountain Mover | The explosion created by detonating the large plasma ball will destroy **_all_** tiles. |
+| Plasma Splash | Makes uncharged plasma deal damage in a small area of effect. |
+| Thin Containment Field | Large plasma will explode on contact with small plasma. |
+
+## Overclocks
+The EPC has 3 overclocks associated with it.
+| Persistant Plasma | Large plasma will explode on contact and linger for 5 seconds. |
+| Cold Plasma | Plasma will inflict cold debuffs on striking an enemy. |
+| Heavy Hitter | Plasma is no longer chargeable, but comes out fully charged. |
 
 ## Notes
- - Plasma shot from the EPC has a faint purple glow. This can be used to find caves.
- - Mountain Mover is useful for builders who want to destroy large amounts of terrain without sticky dynamite. 
- - As Piercing Plasma removes the ability to detonate large plasma, it synergizes with Overtuned Nozzle.
+ - Plasma shot from the EPC has a faint purple glow. This can be used to navigate in caves.
+ - The EPC is the first upgradable weapon obtainable, available pre-boss.
+ - Charged shots do not cost any extra mana to shoot.
+ - Charged shot explosions (from Thin Containment Field or Persistant Plasma) will inflict stun on enemies. Stun does not affect bosses.
