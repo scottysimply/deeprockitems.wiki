@@ -5,7 +5,7 @@
 | Mana cost: 7 |
 | Use time: 14 (insanely fast) |
 | Charge time: 0.75s |
-| Sell price: 0g |
+| Sell price: 1g 60s |
 
 The **Experimental Plasma Charger (EPC)** is a Pre-Hardmode magic weapon that shoots small plasma balls. When the weapon reaches full charge, the weapon will instead fire a large, slow moving plasma orb that deals 3x the base damage of the weapon.
 
