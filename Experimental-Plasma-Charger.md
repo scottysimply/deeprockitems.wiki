@@ -28,6 +28,8 @@ The EPC has 6 upgrades associated with it.
 
 ## Overclocks
 The EPC has 3 overclocks associated with it.
+| Overclock | Description
+|:------------- |:----------------- |
 | Persistant Plasma | Large plasma will explode on contact and linger for 5 seconds. |
 | Cold Plasma | Plasma will inflict cold debuffs on striking an enemy. |
 | Heavy Hitter | Plasma is no longer chargeable, but comes out fully charged. |
