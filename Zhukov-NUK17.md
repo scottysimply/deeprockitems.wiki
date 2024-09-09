@@ -1,4 +1,4 @@
-| <img src="https://github.com/scottysimply/deeprockitems/blob/1.4.4/Content/Items/Weapons/Zhukovs.png" alt="Icon for the Experimental Plasma Charger." style="height:1em"/> Experimental Plasma Charger |
+| <img src="https://github.com/scottysimply/deeprockitems/blob/1.4.4/Content/Items/Weapons/Zhukovs.png" alt="Icon for the Zhukovs." style="height:1em"/> Zhukov NUK17 |
 | ---------- |
 | Damage: 28 |
 | Crit chance: 4% | 
@@ -11,7 +11,7 @@ The **Zhukov NUK17** is a Hardmode ranged weapon that fires two shots in quick s
 The Zhukovs are not used in any recipes.
 | Result               | Ingredients                                                        | Station       |
 |:--------------------:| ------------------------------------------------------------------ |:-------------:|
-| **Experimental Plasma Charger** | 1x Phoenix Blaster<br>2x Illegal Gun Parts<br>15x Souls of Night| Anvil |
+| **Zhukovs NUK17** | 1x Phoenix Blaster<br>2x Illegal Gun Parts<br>15x Souls of Night| Anvil |
 
 ## Upgrades
 The Zhukovs have 6 upgrades associated with them.
