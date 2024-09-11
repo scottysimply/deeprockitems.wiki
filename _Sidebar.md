@@ -3,4 +3,5 @@
     - [[Experimental Plasma Charger]]
     - [[Jury‐Rigged Boomstick]]
     - [[Sludge Pump]]
+    - [[Zhukov NUK17]]
     - [[M1000 Classic]]
