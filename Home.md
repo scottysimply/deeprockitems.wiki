@@ -1,2 +1,2 @@
-# The Official Deep Rock Galactic Items
-This mod is a homage to the game Deep Rock Galactic, a 4-player PVE shooter. In Deep Rock Galactic, you play as a dwarf working on a planet-wide mining operation on Hoxxes-IV, however the life on the planet _really_ doesn't want you there. You can play as one of 4 classes, each with a completely different play-style and unique weapons.
+# The Official Deep Rock Galactic Items Wiki
+This mod is a homage to the game Deep Rock Galactic, a 4-player PVE shooter. In Deep Rock Galactic, you play as a dwarf working on a planet-wide mining operation on Hoxxes-IV, fighting swarms of bugs. You can play as one of 4 classes, each with a completely different play-style and unique weapons. This mod introduces 5 weapons from DRG, 1 NPC, and 1 pet.
